@@ -3,7 +3,7 @@
   "display_name": "Península de Maraú",
   "origin_city": "Rio de Janeiro",
   "destination_city": "Ilhéus",
-  "generated_at": "2026-12-30T18:15",
+  "generated_at": "2026-12-31T00:18",
   "target_nights": 10,
   "has_real_data": false,
   "routes": [
@@ -192,7 +192,7 @@
   },
   "price_history": [
     {
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "price": 2500.0
     }
   ],
